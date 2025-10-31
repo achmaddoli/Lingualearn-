@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="judul">Scholarships Awardees</string>
+    <string name="p1">Achmad Doli Harahap - IISMA AWARDEE</string>
+    <string name="p2">Marcellino Enrique - CHINESE SCHOLARSHIP</string>
+    <string name="p3">Afdhal - CHINESE SCHOLARSHIP</string>
+    <string name="p4">Faalih Asyrof - LPDP AWARDEE</string>
+    <string name="p5">Mark Ufie - LPDP AWARDEE</string>
+    <string name="p6">Erlin - HONGKONG SCHOLARSHIP</string>
+    <string name="p7">Nadhira Fidelia Zulkifar - LPDP AWARDEE</string>
+
+</resources>
